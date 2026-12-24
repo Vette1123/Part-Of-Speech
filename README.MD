@@ -46,4 +46,4 @@ yarn start    # CRA dev server on :3000
 ```
 
 ## 🙌 Credits
-Built by [Mohamed Gado](https://mohamedgado.com).
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/part-of-speech)).
